@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/computation"
+        android:layout_width="162dp"
+        android:layout_height="37dp"
+        android:layout_marginTop="78dp"
+        android:layout_marginBottom="79dp"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:text="Grade Computation "
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@+id/prelim"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/prelim"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="149dp"
+        android:ems="10"
+        android:hint="Prelim Grade"
+        android:inputType="text"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/midterm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="36dp"
+        android:ems="10"
+        android:hint="Midterm Grade"
+        android:inputType="text"
+        app:layout_constraintStart_toStartOf="@+id/prelim"
+        app:layout_constraintTop_toBottomOf="@+id/prelim" />
+
+    <EditText
+        android:id="@+id/prefinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:layout_marginTop="34dp"
+        android:ems="10"
+        android:hint="Prefinal Grade"
+        android:inputType="text"
+        app:layout_constraintStart_toStartOf="@+id/midterm"
+        app:layout_constraintTop_toBottomOf="@+id/midterm" />
+
+    <EditText
+        android:id="@+id/finals"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="38dp"
+        android:ems="10"
+        android:hint="Final Grade"
+        android:inputType="text"
+        app:layout_constraintStart_toStartOf="@+id/prefinal"
+        app:layout_constraintTop_toBottomOf="@+id/prefinal" />
+
+    <TextView
+        android:id="@+id/average"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="28dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Average:"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="@+id/finals"
+        app:layout_constraintTop_toBottomOf="@+id/finals" />
+
+    <Button
+        android:id="@+id/computeButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="85dp"
+        android:layout_marginTop="28dp"
+        android:text="Compute"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/average" />
+
+    <Button
+        android:id="@+id/clearButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="33dp"
+        android:text="Clear"
+        app:layout_constraintBaseline_toBaselineOf="@+id/computeButton"
+        app:layout_constraintStart_toEndOf="@+id/computeButton" />
+</androidx.constraintlayout.widget.ConstraintLayout>
